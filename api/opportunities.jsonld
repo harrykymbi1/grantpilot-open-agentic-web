@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "itemListElement": [
+    {
+      "@context": "https://schema.org",
+      "@type": "GrantOpportunity",
+      "id": "edp-grid-resilience-2027",
+      "title": "Clean Grid & Community Micro-Resilience Open Call",
+      "funder": "European Energy Innovation Trust",
+      "awardEUR": 10000,
+      "entryFee": 0,
+      "worldwideEligible": true,
+      "allowedEntities": [
+        "individual",
+        "nonprofit",
+        "startup"
+      ],
+      "minTRL": 6,
+      "domains": [
+        "energy",
+        "climate",
+        "ai",
+        "infrastructure"
+      ],
+      "deadline": "2027-01-15",
+      "requiredDeliverables": [
+        "4-page Technical Dossier PDF",
+        "6-Month Pilot Budget",
+        "IP Compliance Declaration"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "GrantOpportunity",
+      "id": "civic-elder-care-voice-grant",
+      "title": "Accessible Aging & Voice AI Community Impact Fund",
+      "funder": "Global Civic Health Foundation",
+      "awardEUR": 25000,
+      "entryFee": 0,
+      "worldwideEligible": true,
+      "allowedEntities": [
+        "individual",
+        "nonprofit",
+        "research"
+      ],
+      "minTRL": 5,
+      "domains": [
+        "healthcare",
+        "accessibility",
+        "voice-ai",
+        "community"
+      ],
+      "deadline": "2027-01-25",
+      "requiredDeliverables": [
+        "Working Prototype URL",
+        "2-Min Accessibility Walkthrough",
+        "Impact Metrics Table"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "GrantOpportunity",
+      "id": "closed-local-only-fund",
+      "title": "Municipal-Only Paid Membership Grant",
+      "funder": "Local Chamber",
+      "awardEUR": 5000,
+      "entryFee": 150,
+      "worldwideEligible": false,
+      "allowedEntities": [
+        "municipality"
+      ],
+      "minTRL": 8,
+      "domains": [
+        "energy"
+      ],
+      "deadline": "2027-02-01",
+      "requiredDeliverables": [
+        "Municipal Seal"
+      ]
+    }
+  ]
+}

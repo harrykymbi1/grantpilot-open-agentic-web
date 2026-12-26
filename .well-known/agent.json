@@ -1,0 +1,16 @@
+{
+  "name": "GrantPilot Open Agentic Matcher",
+  "version": "1.0.0",
+  "protocol": "open-agentic-web-a2a/1.0",
+  "description": "Verifies 4-gate eligibility (zero-fee, entity type, TRL, domain) over JSON-LD profiles and outputs transparent checklists.",
+  "endpoints": {
+    "agentCard": "https://harrykymbi1.github.io/grantpilot-open-agentic-web/.well-known/agent.json",
+    "opportunitiesCatalog": "https://harrykymbi1.github.io/grantpilot-open-agentic-web/api/opportunities.jsonld",
+    "a2aJsonRpc": "https://harrykymbi1.github.io/grantpilot-open-agentic-web/api/a2a"
+  },
+  "capabilities": [
+    "jsonld_profile_ingestion",
+    "deterministic_eligibility_audit",
+    "checklist_synthesis"
+  ]
+}
